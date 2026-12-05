@@ -1,12 +1,12 @@
 {
   "meta": {
-    "scraped_at": "2026-12-04T13:08:16.391647",
-    "total_courses": 113,
+    "scraped_at": "2026-12-05T06:16:38.168415",
+    "total_courses": 115,
     "blocked": 0,
     "expired": 0,
     "cleaned": 0,
     "by_platform": {
-      "Udemy": 113
+      "Udemy": 115
     },
     "source_counts": {
       "coursevania.com": 0,
@@ -14,7 +14,7 @@
       "freebiesglobal.com": 113,
       "udemyfreecourses.org": 0,
       "free-courses.eu": 0,
-      "udemyfree.eu.org": 0,
+      "udemyfree.eu.org": 2,
       "idownloadcoupon.com": 0,
       "tutorialbar.com": 0,
       "discudemy.com": 0,
@@ -38,11 +38,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.419528",
-      "last_seen_at": "2026-12-04T13:04:44.419528",
-      "expires_at": "2026-12-07T13:04:44.419537",
+      "scraped_at": "2026-12-05T06:12:52.310058",
+      "last_seen_at": "2026-12-05T06:12:52.310058",
+      "expires_at": "2026-12-08T06:12:52.310070",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:42.316503"
+      "last_verified_at": "2026-12-05T06:16:05.371874"
     },
     {
       "id": "udemy:chief-of-staff-ru",
@@ -60,11 +60,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.419767",
-      "last_seen_at": "2026-12-04T13:04:44.419767",
-      "expires_at": "2026-12-07T13:04:44.419770",
+      "scraped_at": "2026-12-05T06:12:52.310215",
+      "last_seen_at": "2026-12-05T06:12:52.310215",
+      "expires_at": "2026-12-08T06:12:52.310216",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:42.928625"
+      "last_verified_at": "2026-12-05T06:16:05.968748"
     },
     {
       "id": "udemy:building-resilient-teams-overcome-challenges-together",
@@ -82,11 +82,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.419893",
-      "last_seen_at": "2026-12-04T13:04:44.419893",
-      "expires_at": "2026-12-07T13:04:44.419896",
+      "scraped_at": "2026-12-05T06:12:52.310310",
+      "last_seen_at": "2026-12-05T06:12:52.310310",
+      "expires_at": "2026-12-08T06:12:52.310311",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:43.521578"
+      "last_verified_at": "2026-12-05T06:16:06.553234"
     },
     {
       "id": "udemy:transformacion-digital-de-rrhh-hris-lms-ai-chatgpt-es",
@@ -104,11 +104,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.420005",
-      "last_seen_at": "2026-12-04T13:04:44.420005",
-      "expires_at": "2026-12-07T13:04:44.420011",
+      "scraped_at": "2026-12-05T06:12:52.310376",
+      "last_seen_at": "2026-12-05T06:12:52.310376",
+      "expires_at": "2026-12-08T06:12:52.310378",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:44.114233"
+      "last_verified_at": "2026-12-05T06:16:07.139340"
     },
     {
       "id": "udemy:evaluacion-de-puestos-y-gradacion-salarial-justa-es",
@@ -126,11 +126,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.420128",
-      "last_seen_at": "2026-12-04T13:04:44.420128",
-      "expires_at": "2026-12-07T13:04:44.420130",
+      "scraped_at": "2026-12-05T06:12:52.310447",
+      "last_seen_at": "2026-12-05T06:12:52.310447",
+      "expires_at": "2026-12-08T06:12:52.310448",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:44.727112"
+      "last_verified_at": "2026-12-05T06:16:07.726016"
     },
     {
       "id": "udemy:linkedin-recruiter-yetenek-kaynaklar-ve-aday-arama-tr",
@@ -148,11 +148,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.420251",
-      "last_seen_at": "2026-12-04T13:04:44.420251",
-      "expires_at": "2026-12-07T13:04:44.420253",
+      "scraped_at": "2026-12-05T06:12:52.310526",
+      "last_seen_at": "2026-12-05T06:12:52.310526",
+      "expires_at": "2026-12-08T06:12:52.310527",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:45.321091"
+      "last_verified_at": "2026-12-05T06:16:08.319467"
     },
     {
       "id": "udemy:modern-hrbp",
@@ -170,11 +170,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.420373",
-      "last_seen_at": "2026-12-04T13:04:44.420373",
-      "expires_at": "2026-12-07T13:04:44.420375",
+      "scraped_at": "2026-12-05T06:12:52.310595",
+      "last_seen_at": "2026-12-05T06:12:52.310595",
+      "expires_at": "2026-12-08T06:12:52.310597",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:45.927760"
+      "last_verified_at": "2026-12-05T06:16:08.921632"
     },
     {
       "id": "udemy:compensation-benefits-politica-retributiva-e-premi-it",
@@ -192,11 +192,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.420505",
-      "last_seen_at": "2026-12-04T13:04:44.420505",
-      "expires_at": "2026-12-07T13:04:44.420508",
+      "scraped_at": "2026-12-05T06:12:52.310662",
+      "last_seen_at": "2026-12-05T06:12:52.310662",
+      "expires_at": "2026-12-08T06:12:52.310663",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:46.541564"
+      "last_verified_at": "2026-12-05T06:16:09.522160"
     },
     {
       "id": "udemy:account-based-marketing-increase-your-b2b-efficiency",
@@ -214,11 +214,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.420618",
-      "last_seen_at": "2026-12-04T13:04:44.420618",
-      "expires_at": "2026-12-07T13:04:44.420620",
+      "scraped_at": "2026-12-05T06:12:52.310725",
+      "last_seen_at": "2026-12-05T06:12:52.310725",
+      "expires_at": "2026-12-08T06:12:52.310726",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:47.153541"
+      "last_verified_at": "2026-12-05T06:16:10.109938"
     },
     {
       "id": "udemy:amazon-fba-guide",
@@ -236,11 +236,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.420728",
-      "last_seen_at": "2026-12-04T13:04:44.420728",
-      "expires_at": "2026-12-07T13:04:44.420730",
+      "scraped_at": "2026-12-05T06:12:52.310789",
+      "last_seen_at": "2026-12-05T06:12:52.310789",
+      "expires_at": "2026-12-08T06:12:52.310790",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:47.790581"
+      "last_verified_at": "2026-12-05T06:16:10.708098"
     },
     {
       "id": "udemy:authentic-leadership-t",
@@ -258,11 +258,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.420826",
-      "last_seen_at": "2026-12-04T13:04:44.420826",
-      "expires_at": "2026-12-07T13:04:44.420828",
+      "scraped_at": "2026-12-05T06:12:52.310848",
+      "last_seen_at": "2026-12-05T06:12:52.310848",
+      "expires_at": "2026-12-08T06:12:52.310851",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:48.382363"
+      "last_verified_at": "2026-12-05T06:16:11.300340"
     },
     {
       "id": "udemy:currency-management-for-small-businesses-corporates",
@@ -280,11 +280,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.420928",
-      "last_seen_at": "2026-12-04T13:04:44.420928",
-      "expires_at": "2026-12-07T13:04:44.420930",
+      "scraped_at": "2026-12-05T06:12:52.310905",
+      "last_seen_at": "2026-12-05T06:12:52.310905",
+      "expires_at": "2026-12-08T06:12:52.310906",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:48.995621"
+      "last_verified_at": "2026-12-05T06:16:11.887268"
     },
     {
       "id": "udemy:prioritization-techniques-for-decision-makers-and-leaders",
@@ -302,11 +302,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.421038",
-      "last_seen_at": "2026-12-04T13:04:44.421038",
-      "expires_at": "2026-12-07T13:04:44.421043",
+      "scraped_at": "2026-12-05T06:12:52.310970",
+      "last_seen_at": "2026-12-05T06:12:52.310970",
+      "expires_at": "2026-12-08T06:12:52.310971",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:49.611148"
+      "last_verified_at": "2026-12-05T06:16:12.487563"
     },
     {
       "id": "udemy:c-basics-from-zero-to-first-applications",
@@ -324,11 +324,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.421139",
-      "last_seen_at": "2026-12-04T13:04:44.421139",
-      "expires_at": "2026-12-07T13:04:44.421141",
+      "scraped_at": "2026-12-05T06:12:52.311031",
+      "last_seen_at": "2026-12-05T06:12:52.311031",
+      "expires_at": "2026-12-08T06:12:52.311032",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:50.228306"
+      "last_verified_at": "2026-12-05T06:16:13.122884"
     },
     {
       "id": "udemy:wordpress-and-hosting-for-beginners",
@@ -346,11 +346,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.421237",
-      "last_seen_at": "2026-12-04T13:04:44.421237",
-      "expires_at": "2026-12-07T13:04:44.421239",
+      "scraped_at": "2026-12-05T06:12:52.311088",
+      "last_seen_at": "2026-12-05T06:12:52.311088",
+      "expires_at": "2026-12-08T06:12:52.311089",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:50.834649"
+      "last_verified_at": "2026-12-05T06:16:13.710570"
     },
     {
       "id": "udemy:mastering-operating-systems-unlocked-a-hands-on-guide",
@@ -368,11 +368,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.421344",
-      "last_seen_at": "2026-12-04T13:04:44.421344",
-      "expires_at": "2026-12-07T13:04:44.421346",
+      "scraped_at": "2026-12-05T06:12:52.311149",
+      "last_seen_at": "2026-12-05T06:12:52.311149",
+      "expires_at": "2026-12-08T06:12:52.311150",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:51.554921"
+      "last_verified_at": "2026-12-05T06:16:14.293312"
     },
     {
       "id": "udemy:be-professional-with-metasploit-framework-course-msf-a-to-z",
@@ -390,11 +390,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.421472",
-      "last_seen_at": "2026-12-04T13:04:44.421472",
-      "expires_at": "2026-12-07T13:04:44.421474",
+      "scraped_at": "2026-12-05T06:12:52.311210",
+      "last_seen_at": "2026-12-05T06:12:52.311210",
+      "expires_at": "2026-12-08T06:12:52.311211",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:52.148184"
+      "last_verified_at": "2026-12-05T06:16:14.894076"
     },
     {
       "id": "udemy:principles-of-chemical-processes-material-energy-balance",
@@ -412,11 +412,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.421594",
-      "last_seen_at": "2026-12-04T13:04:44.421594",
-      "expires_at": "2026-12-07T13:04:44.421596",
+      "scraped_at": "2026-12-05T06:12:52.311287",
+      "last_seen_at": "2026-12-05T06:12:52.311287",
+      "expires_at": "2026-12-08T06:12:52.311288",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:52.824612"
+      "last_verified_at": "2026-12-05T06:16:15.486458"
     },
     {
       "id": "udemy:fundamentals-of-manufacturing-materials-processes-systems",
@@ -434,11 +434,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.421701",
-      "last_seen_at": "2026-12-04T13:04:44.421701",
-      "expires_at": "2026-12-07T13:04:44.421703",
+      "scraped_at": "2026-12-05T06:12:52.311346",
+      "last_seen_at": "2026-12-05T06:12:52.311346",
+      "expires_at": "2026-12-08T06:12:52.311347",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:53.427425"
+      "last_verified_at": "2026-12-05T06:16:16.092862"
     },
     {
       "id": "udemy:certification-in-welding-technology-for-processing-engineers",
@@ -456,11 +456,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.421906",
-      "last_seen_at": "2026-12-04T13:04:44.421906",
-      "expires_at": "2026-12-07T13:04:44.421908",
+      "scraped_at": "2026-12-05T06:12:52.311462",
+      "last_seen_at": "2026-12-05T06:12:52.311462",
+      "expires_at": "2026-12-08T06:12:52.311463",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:54.031563"
+      "last_verified_at": "2026-12-05T06:16:16.680005"
     },
     {
       "id": "udemy:certification-in-fundamentals-of-metal-forming-processes",
@@ -478,11 +478,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.422018",
-      "last_seen_at": "2026-12-04T13:04:44.422018",
-      "expires_at": "2026-12-07T13:04:44.422020",
+      "scraped_at": "2026-12-05T06:12:52.311527",
+      "last_seen_at": "2026-12-05T06:12:52.311527",
+      "expires_at": "2026-12-08T06:12:52.311528",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:54.651305"
+      "last_verified_at": "2026-12-05T06:16:17.271180"
     },
     {
       "id": "udemy:fundamentals-of-advanced-metal-machining-techniques",
@@ -500,11 +500,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.422125",
-      "last_seen_at": "2026-12-04T13:04:44.422125",
-      "expires_at": "2026-12-07T13:04:44.422127",
+      "scraped_at": "2026-12-05T06:12:52.311586",
+      "last_seen_at": "2026-12-05T06:12:52.311586",
+      "expires_at": "2026-12-08T06:12:52.311587",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:55.292908"
+      "last_verified_at": "2026-12-05T06:16:17.866180"
     },
     {
       "id": "udemy:metal-casting-techniques-materials-and-product-design-afs",
@@ -522,11 +522,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.422239",
-      "last_seen_at": "2026-12-04T13:04:44.422239",
-      "expires_at": "2026-12-07T13:04:44.422241",
+      "scraped_at": "2026-12-05T06:12:52.311653",
+      "last_seen_at": "2026-12-05T06:12:52.311653",
+      "expires_at": "2026-12-08T06:12:52.311654",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:55.896819"
+      "last_verified_at": "2026-12-05T06:16:18.460219"
     },
     {
       "id": "udemy:fundamentals-of-manufacturing-processes-for-engineers",
@@ -544,11 +544,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.422447",
-      "last_seen_at": "2026-12-04T13:04:44.422447",
-      "expires_at": "2026-12-07T13:04:44.422453",
+      "scraped_at": "2026-12-05T06:12:52.311764",
+      "last_seen_at": "2026-12-05T06:12:52.311764",
+      "expires_at": "2026-12-08T06:12:52.311765",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:56.630597"
+      "last_verified_at": "2026-12-05T06:16:19.061137"
     },
     {
       "id": "udemy:plastic-molding-fundamentals-spe-certification-program",
@@ -566,11 +566,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.422570",
-      "last_seen_at": "2026-12-04T13:04:44.422570",
-      "expires_at": "2026-12-07T13:04:44.422572",
+      "scraped_at": "2026-12-05T06:12:52.311835",
+      "last_seen_at": "2026-12-05T06:12:52.311835",
+      "expires_at": "2026-12-08T06:12:52.311836",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:57.260136"
+      "last_verified_at": "2026-12-05T06:16:19.642551"
     },
     {
       "id": "udemy:generative-ki-risiken-cybersicherheit-llm-sicherheit",
@@ -588,11 +588,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.422686",
-      "last_seen_at": "2026-12-04T13:04:44.422686",
-      "expires_at": "2026-12-07T13:04:44.422688",
+      "scraped_at": "2026-12-05T06:12:52.311906",
+      "last_seen_at": "2026-12-05T06:12:52.311906",
+      "expires_at": "2026-12-08T06:12:52.311907",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:57.876912"
+      "last_verified_at": "2026-12-05T06:16:20.227004"
     },
     {
       "id": "udemy:combustion-of-fuels-solid-liquid-and-gaseous-fuels-2024",
@@ -610,11 +610,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.422797",
-      "last_seen_at": "2026-12-04T13:04:44.422797",
-      "expires_at": "2026-12-07T13:04:44.422799",
+      "scraped_at": "2026-12-05T06:12:52.311976",
+      "last_seen_at": "2026-12-05T06:12:52.311976",
+      "expires_at": "2026-12-08T06:12:52.311977",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:58.478164"
+      "last_verified_at": "2026-12-05T06:16:20.812128"
     },
     {
       "id": "udemy:self-discipline-will-change-your-life-for-good",
@@ -632,11 +632,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.422906",
-      "last_seen_at": "2026-12-04T13:04:44.422906",
-      "expires_at": "2026-12-07T13:04:44.422908",
+      "scraped_at": "2026-12-05T06:12:52.312044",
+      "last_seen_at": "2026-12-05T06:12:52.312044",
+      "expires_at": "2026-12-08T06:12:52.312045",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:59.093812"
+      "last_verified_at": "2026-12-05T06:16:21.397114"
     },
     {
       "id": "udemy:strategic-partnerships-and-collaborations",
@@ -654,11 +654,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.423011",
-      "last_seen_at": "2026-12-04T13:04:44.423011",
-      "expires_at": "2026-12-07T13:04:44.423013",
+      "scraped_at": "2026-12-05T06:12:52.312110",
+      "last_seen_at": "2026-12-05T06:12:52.312110",
+      "expires_at": "2026-12-08T06:12:52.312112",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:07:59.696915"
+      "last_verified_at": "2026-12-05T06:16:21.981883"
     },
     {
       "id": "udemy:your-words-powerful-tools",
@@ -676,11 +676,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.423115",
-      "last_seen_at": "2026-12-04T13:04:44.423115",
-      "expires_at": "2026-12-07T13:04:44.423117",
+      "scraped_at": "2026-12-05T06:12:52.312171",
+      "last_seen_at": "2026-12-05T06:12:52.312171",
+      "expires_at": "2026-12-08T06:12:52.312172",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:00.291099"
+      "last_verified_at": "2026-12-05T06:16:22.575257"
     },
     {
       "id": "udemy:vigilant-leadership",
@@ -698,11 +698,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.423211",
-      "last_seen_at": "2026-12-04T13:04:44.423211",
-      "expires_at": "2026-12-07T13:04:44.423213",
+      "scraped_at": "2026-12-05T06:12:52.312251",
+      "last_seen_at": "2026-12-05T06:12:52.312251",
+      "expires_at": "2026-12-08T06:12:52.312255",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:00.884565"
+      "last_verified_at": "2026-12-05T06:16:23.157550"
     },
     {
       "id": "udemy:time-management-productivity-decision-making-tools-aids",
@@ -720,11 +720,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.423312",
-      "last_seen_at": "2026-12-04T13:04:44.423312",
-      "expires_at": "2026-12-07T13:04:44.423313",
+      "scraped_at": "2026-12-05T06:12:52.312335",
+      "last_seen_at": "2026-12-05T06:12:52.312335",
+      "expires_at": "2026-12-08T06:12:52.312336",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:01.471024"
+      "last_verified_at": "2026-12-05T06:16:23.745442"
     },
     {
       "id": "udemy:fundamentals-of-successful-leadership-leading-with-impact",
@@ -742,11 +742,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.423432",
-      "last_seen_at": "2026-12-04T13:04:44.423432",
-      "expires_at": "2026-12-07T13:04:44.423434",
+      "scraped_at": "2026-12-05T06:12:52.312400",
+      "last_seen_at": "2026-12-05T06:12:52.312400",
+      "expires_at": "2026-12-08T06:12:52.312401",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:02.084875"
+      "last_verified_at": "2026-12-05T06:16:24.341419"
     },
     {
       "id": "udemy:fundamentals-of-financial-services",
@@ -764,11 +764,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.423540",
-      "last_seen_at": "2026-12-04T13:04:44.423540",
-      "expires_at": "2026-12-07T13:04:44.423545",
+      "scraped_at": "2026-12-05T06:12:52.312460",
+      "last_seen_at": "2026-12-05T06:12:52.312460",
+      "expires_at": "2026-12-08T06:12:52.312461",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:02.920555"
+      "last_verified_at": "2026-12-05T06:16:24.971893"
     },
     {
       "id": "udemy:bienestar-laboral-disena-programas-eficaces-de-salud-es",
@@ -786,11 +786,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.423653",
-      "last_seen_at": "2026-12-04T13:04:44.423653",
-      "expires_at": "2026-12-07T13:04:44.423655",
+      "scraped_at": "2026-12-05T06:12:52.312521",
+      "last_seen_at": "2026-12-05T06:12:52.312521",
+      "expires_at": "2026-12-08T06:12:52.312522",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:03.557613"
+      "last_verified_at": "2026-12-05T06:16:25.558404"
     },
     {
       "id": "udemy:habilidades-de-liderazgo-servant-leadership-situacional",
@@ -808,11 +808,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.423761",
-      "last_seen_at": "2026-12-04T13:04:44.423761",
-      "expires_at": "2026-12-07T13:04:44.423763",
+      "scraped_at": "2026-12-05T06:12:52.312577",
+      "last_seen_at": "2026-12-05T06:12:52.312577",
+      "expires_at": "2026-12-08T06:12:52.312577",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:04.147672"
+      "last_verified_at": "2026-12-05T06:16:26.192687"
     },
     {
       "id": "udemy:linkedin-recruiter-sourcing-recherche-de-talents-fr",
@@ -830,11 +830,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.423868",
-      "last_seen_at": "2026-12-04T13:04:44.423868",
-      "expires_at": "2026-12-07T13:04:44.423870",
+      "scraped_at": "2026-12-05T06:12:52.312640",
+      "last_seen_at": "2026-12-05T06:12:52.312640",
+      "expires_at": "2026-12-08T06:12:52.312641",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:04.750046"
+      "last_verified_at": "2026-12-05T06:16:26.775880"
     },
     {
       "id": "udemy:is-degerleme-ve-adil-ucret-yaplar-olusturma-tr",
@@ -852,11 +852,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.423983",
-      "last_seen_at": "2026-12-04T13:04:44.423983",
-      "expires_at": "2026-12-07T13:04:44.423985",
+      "scraped_at": "2026-12-05T06:12:52.312709",
+      "last_seen_at": "2026-12-05T06:12:52.312709",
+      "expires_at": "2026-12-08T06:12:52.312710",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:05.345750"
+      "last_verified_at": "2026-12-05T06:16:27.374333"
     },
     {
       "id": "udemy:international-hr-build-global-people-culture-strategy",
@@ -874,11 +874,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.424089",
-      "last_seen_at": "2026-12-04T13:04:44.424089",
-      "expires_at": "2026-12-07T13:04:44.424091",
+      "scraped_at": "2026-12-05T06:12:52.312772",
+      "last_seen_at": "2026-12-05T06:12:52.312772",
+      "expires_at": "2026-12-08T06:12:52.312773",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:05.972825"
+      "last_verified_at": "2026-12-05T06:16:27.970398"
     },
     {
       "id": "udemy:dominio-de-la-estrategia-de-gestion-del-talento-es",
@@ -896,11 +896,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.424203",
-      "last_seen_at": "2026-12-04T13:04:44.424203",
-      "expires_at": "2026-12-07T13:04:44.424205",
+      "scraped_at": "2026-12-05T06:12:52.312837",
+      "last_seen_at": "2026-12-05T06:12:52.312837",
+      "expires_at": "2026-12-08T06:12:52.312838",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:06.593820"
+      "last_verified_at": "2026-12-05T06:16:28.556752"
     },
     {
       "id": "udemy:comunicacion-interna-para-rr-hh-e-innovacion-es",
@@ -918,11 +918,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.424320",
-      "last_seen_at": "2026-12-04T13:04:44.424320",
-      "expires_at": "2026-12-07T13:04:44.424322",
+      "scraped_at": "2026-12-05T06:12:52.312902",
+      "last_seen_at": "2026-12-05T06:12:52.312902",
+      "expires_at": "2026-12-08T06:12:52.312904",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:07.192174"
+      "last_verified_at": "2026-12-05T06:16:29.165048"
     },
     {
       "id": "udemy:total-rewards-recompensas-totales-compensacion-y-beneficios",
@@ -940,11 +940,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.424446",
-      "last_seen_at": "2026-12-04T13:04:44.424446",
-      "expires_at": "2026-12-07T13:04:44.424448",
+      "scraped_at": "2026-12-05T06:12:52.312958",
+      "last_seen_at": "2026-12-05T06:12:52.312958",
+      "expires_at": "2026-12-08T06:12:52.312958",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:07.791568"
+      "last_verified_at": "2026-12-05T06:16:29.757783"
     },
     {
       "id": "udemy:szkolenie-mentoringowe-zostan-zaufanym-mentorem-pl",
@@ -962,11 +962,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.424556",
-      "last_seen_at": "2026-12-04T13:04:44.424556",
-      "expires_at": "2026-12-07T13:04:44.424558",
+      "scraped_at": "2026-12-05T06:12:52.313016",
+      "last_seen_at": "2026-12-05T06:12:52.313016",
+      "expires_at": "2026-12-08T06:12:52.313017",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:08.389028"
+      "last_verified_at": "2026-12-05T06:16:30.346926"
     },
     {
       "id": "udemy:hr-budgettering-onder-de-knie-krijgen-nl",
@@ -984,11 +984,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.424664",
-      "last_seen_at": "2026-12-04T13:04:44.424664",
-      "expires_at": "2026-12-07T13:04:44.424669",
+      "scraped_at": "2026-12-05T06:12:52.313079",
+      "last_seen_at": "2026-12-05T06:12:52.313079",
+      "expires_at": "2026-12-08T06:12:52.313080",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:09.006090"
+      "last_verified_at": "2026-12-05T06:16:30.930487"
     },
     {
       "id": "udemy:bootcamp-az-900-microsoft-azure-fundamentals",
@@ -1006,11 +1006,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.424770",
-      "last_seen_at": "2026-12-04T13:04:44.424770",
-      "expires_at": "2026-12-07T13:04:44.424772",
+      "scraped_at": "2026-12-05T06:12:52.313139",
+      "last_seen_at": "2026-12-05T06:12:52.313139",
+      "expires_at": "2026-12-08T06:12:52.313140",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:09.628381"
+      "last_verified_at": "2026-12-05T06:16:31.514310"
     },
     {
       "id": "udemy:changement-climatique",
@@ -1028,11 +1028,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.424877",
-      "last_seen_at": "2026-12-04T13:04:44.424877",
-      "expires_at": "2026-12-07T13:04:44.424879",
+      "scraped_at": "2026-12-05T06:12:52.313203",
+      "last_seen_at": "2026-12-05T06:12:52.313203",
+      "expires_at": "2026-12-08T06:12:52.313204",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:10.231927"
+      "last_verified_at": "2026-12-05T06:16:32.098191"
     },
     {
       "id": "udemy:microsoft-access-desde-cero",
@@ -1050,11 +1050,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.424982",
-      "last_seen_at": "2026-12-04T13:04:44.424982",
-      "expires_at": "2026-12-07T13:04:44.424984",
+      "scraped_at": "2026-12-05T06:12:52.313293",
+      "last_seen_at": "2026-12-05T06:12:52.313293",
+      "expires_at": "2026-12-08T06:12:52.313294",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:10.821839"
+      "last_verified_at": "2026-12-05T06:16:32.679062"
     },
     {
       "id": "udemy:funciones-tablas-dinamicas-chatgpt-y-mas-con-google-sheets",
@@ -1072,11 +1072,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.425092",
-      "last_seen_at": "2026-12-04T13:04:44.425092",
-      "expires_at": "2026-12-07T13:04:44.425094",
+      "scraped_at": "2026-12-05T06:12:52.313359",
+      "last_seen_at": "2026-12-05T06:12:52.313359",
+      "expires_at": "2026-12-08T06:12:52.313360",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:11.474966"
+      "last_verified_at": "2026-12-05T06:16:33.273087"
     },
     {
       "id": "udemy:crear-una-mesa-de-partes-virtual-con-php-mysql-y-js",
@@ -1094,11 +1094,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.425190",
-      "last_seen_at": "2026-12-04T13:04:44.425190",
-      "expires_at": "2026-12-07T13:04:44.425192",
+      "scraped_at": "2026-12-05T06:12:52.313416",
+      "last_seen_at": "2026-12-05T06:12:52.313416",
+      "expires_at": "2026-12-08T06:12:52.313417",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:12.099875"
+      "last_verified_at": "2026-12-05T06:16:33.872027"
     },
     {
       "id": "udemy:whistleblower-protection-legal-frameworks-ethics",
@@ -1116,11 +1116,11 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.425296",
-      "last_seen_at": "2026-12-04T13:04:44.425296",
-      "expires_at": "2026-12-07T13:04:44.425298",
+      "scraped_at": "2026-12-05T06:12:52.313481",
+      "last_seen_at": "2026-12-05T06:12:52.313481",
+      "expires_at": "2026-12-08T06:12:52.313482",
       "content_status": "pending",
-      "last_verified_at": "2026-12-04T13:08:12.706651"
+      "last_verified_at": "2026-12-05T06:16:34.453017"
     },
     {
       "id": "udemy:gratitude-w",
@@ -1138,9 +1138,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.425404",
-      "last_seen_at": "2026-12-04T13:04:44.425404",
-      "expires_at": "2026-12-07T13:04:44.425406",
+      "scraped_at": "2026-12-05T06:12:52.313540",
+      "last_seen_at": "2026-12-05T06:12:52.313540",
+      "expires_at": "2026-12-08T06:12:52.313543",
       "content_status": "pending"
     },
     {
@@ -1159,9 +1159,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.425526",
-      "last_seen_at": "2026-12-04T13:04:44.425526",
-      "expires_at": "2026-12-07T13:04:44.425528",
+      "scraped_at": "2026-12-05T06:12:52.313615",
+      "last_seen_at": "2026-12-05T06:12:52.313615",
+      "expires_at": "2026-12-08T06:12:52.313616",
       "content_status": "pending"
     },
     {
@@ -1180,9 +1180,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.425623",
-      "last_seen_at": "2026-12-04T13:04:44.425623",
-      "expires_at": "2026-12-07T13:04:44.425625",
+      "scraped_at": "2026-12-05T06:12:52.313675",
+      "last_seen_at": "2026-12-05T06:12:52.313675",
+      "expires_at": "2026-12-08T06:12:52.313676",
       "content_status": "pending"
     },
     {
@@ -1201,9 +1201,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:44.425742",
-      "last_seen_at": "2026-12-04T13:04:44.425742",
-      "expires_at": "2026-12-07T13:04:44.425747",
+      "scraped_at": "2026-12-05T06:12:52.313748",
+      "last_seen_at": "2026-12-05T06:12:52.313748",
+      "expires_at": "2026-12-08T06:12:52.313749",
       "content_status": "pending"
     },
     {
@@ -1222,9 +1222,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.067018",
-      "last_seen_at": "2026-12-04T13:04:46.067018",
-      "expires_at": "2026-12-07T13:04:46.067028",
+      "scraped_at": "2026-12-05T06:12:55.648303",
+      "last_seen_at": "2026-12-05T06:12:55.648303",
+      "expires_at": "2026-12-08T06:12:55.648316",
       "content_status": "pending"
     },
     {
@@ -1243,9 +1243,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.067240",
-      "last_seen_at": "2026-12-04T13:04:46.067240",
-      "expires_at": "2026-12-07T13:04:46.067242",
+      "scraped_at": "2026-12-05T06:12:55.648437",
+      "last_seen_at": "2026-12-05T06:12:55.648437",
+      "expires_at": "2026-12-08T06:12:55.648439",
       "content_status": "pending"
     },
     {
@@ -1264,9 +1264,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.067339",
-      "last_seen_at": "2026-12-04T13:04:46.067339",
-      "expires_at": "2026-12-07T13:04:46.067341",
+      "scraped_at": "2026-12-05T06:12:55.648490",
+      "last_seen_at": "2026-12-05T06:12:55.648490",
+      "expires_at": "2026-12-08T06:12:55.648491",
       "content_status": "pending"
     },
     {
@@ -1285,9 +1285,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.067458",
-      "last_seen_at": "2026-12-04T13:04:46.067458",
-      "expires_at": "2026-12-07T13:04:46.067461",
+      "scraped_at": "2026-12-05T06:12:55.648543",
+      "last_seen_at": "2026-12-05T06:12:55.648543",
+      "expires_at": "2026-12-08T06:12:55.648544",
       "content_status": "pending"
     },
     {
@@ -1306,9 +1306,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.067559",
-      "last_seen_at": "2026-12-04T13:04:46.067559",
-      "expires_at": "2026-12-07T13:04:46.067561",
+      "scraped_at": "2026-12-05T06:12:55.648597",
+      "last_seen_at": "2026-12-05T06:12:55.648597",
+      "expires_at": "2026-12-08T06:12:55.648598",
       "content_status": "pending"
     },
     {
@@ -1327,9 +1327,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.067650",
-      "last_seen_at": "2026-12-04T13:04:46.067650",
-      "expires_at": "2026-12-07T13:04:46.067652",
+      "scraped_at": "2026-12-05T06:12:55.648646",
+      "last_seen_at": "2026-12-05T06:12:55.648646",
+      "expires_at": "2026-12-08T06:12:55.648647",
       "content_status": "pending"
     },
     {
@@ -1348,9 +1348,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.067751",
-      "last_seen_at": "2026-12-04T13:04:46.067751",
-      "expires_at": "2026-12-07T13:04:46.067753",
+      "scraped_at": "2026-12-05T06:12:55.648702",
+      "last_seen_at": "2026-12-05T06:12:55.648702",
+      "expires_at": "2026-12-08T06:12:55.648703",
       "content_status": "pending"
     },
     {
@@ -1369,9 +1369,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.067842",
-      "last_seen_at": "2026-12-04T13:04:46.067842",
-      "expires_at": "2026-12-07T13:04:46.067844",
+      "scraped_at": "2026-12-05T06:12:55.648751",
+      "last_seen_at": "2026-12-05T06:12:55.648751",
+      "expires_at": "2026-12-08T06:12:55.648752",
       "content_status": "pending"
     },
     {
@@ -1390,9 +1390,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.067941",
-      "last_seen_at": "2026-12-04T13:04:46.067941",
-      "expires_at": "2026-12-07T13:04:46.067942",
+      "scraped_at": "2026-12-05T06:12:55.648808",
+      "last_seen_at": "2026-12-05T06:12:55.648808",
+      "expires_at": "2026-12-08T06:12:55.648809",
       "content_status": "pending"
     },
     {
@@ -1411,9 +1411,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.068041",
-      "last_seen_at": "2026-12-04T13:04:46.068041",
-      "expires_at": "2026-12-07T13:04:46.068043",
+      "scraped_at": "2026-12-05T06:12:55.648863",
+      "last_seen_at": "2026-12-05T06:12:55.648863",
+      "expires_at": "2026-12-08T06:12:55.648865",
       "content_status": "pending"
     },
     {
@@ -1432,9 +1432,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.068131",
-      "last_seen_at": "2026-12-04T13:04:46.068131",
-      "expires_at": "2026-12-07T13:04:46.068133",
+      "scraped_at": "2026-12-05T06:12:55.648912",
+      "last_seen_at": "2026-12-05T06:12:55.648912",
+      "expires_at": "2026-12-08T06:12:55.648913",
       "content_status": "pending"
     },
     {
@@ -1453,9 +1453,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.068221",
-      "last_seen_at": "2026-12-04T13:04:46.068221",
-      "expires_at": "2026-12-07T13:04:46.068223",
+      "scraped_at": "2026-12-05T06:12:55.648962",
+      "last_seen_at": "2026-12-05T06:12:55.648962",
+      "expires_at": "2026-12-08T06:12:55.648963",
       "content_status": "pending"
     },
     {
@@ -1474,9 +1474,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.068320",
-      "last_seen_at": "2026-12-04T13:04:46.068320",
-      "expires_at": "2026-12-07T13:04:46.068322",
+      "scraped_at": "2026-12-05T06:12:55.649018",
+      "last_seen_at": "2026-12-05T06:12:55.649018",
+      "expires_at": "2026-12-08T06:12:55.649019",
       "content_status": "pending"
     },
     {
@@ -1495,9 +1495,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.068438",
-      "last_seen_at": "2026-12-04T13:04:46.068438",
-      "expires_at": "2026-12-07T13:04:46.068440",
+      "scraped_at": "2026-12-05T06:12:55.649077",
+      "last_seen_at": "2026-12-05T06:12:55.649077",
+      "expires_at": "2026-12-08T06:12:55.649078",
       "content_status": "pending"
     },
     {
@@ -1516,9 +1516,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.068554",
-      "last_seen_at": "2026-12-04T13:04:46.068554",
-      "expires_at": "2026-12-07T13:04:46.068556",
+      "scraped_at": "2026-12-05T06:12:55.649140",
+      "last_seen_at": "2026-12-05T06:12:55.649140",
+      "expires_at": "2026-12-08T06:12:55.649141",
       "content_status": "pending"
     },
     {
@@ -1537,9 +1537,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.068663",
-      "last_seen_at": "2026-12-04T13:04:46.068663",
-      "expires_at": "2026-12-07T13:04:46.068666",
+      "scraped_at": "2026-12-05T06:12:55.649202",
+      "last_seen_at": "2026-12-05T06:12:55.649202",
+      "expires_at": "2026-12-08T06:12:55.649203",
       "content_status": "pending"
     },
     {
@@ -1558,9 +1558,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.068762",
-      "last_seen_at": "2026-12-04T13:04:46.068762",
-      "expires_at": "2026-12-07T13:04:46.068764",
+      "scraped_at": "2026-12-05T06:12:55.649265",
+      "last_seen_at": "2026-12-05T06:12:55.649265",
+      "expires_at": "2026-12-08T06:12:55.649266",
       "content_status": "pending"
     },
     {
@@ -1579,9 +1579,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.068868",
-      "last_seen_at": "2026-12-04T13:04:46.068868",
-      "expires_at": "2026-12-07T13:04:46.068870",
+      "scraped_at": "2026-12-05T06:12:55.649322",
+      "last_seen_at": "2026-12-05T06:12:55.649322",
+      "expires_at": "2026-12-08T06:12:55.649323",
       "content_status": "pending"
     },
     {
@@ -1600,9 +1600,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.068968",
-      "last_seen_at": "2026-12-04T13:04:46.068968",
-      "expires_at": "2026-12-07T13:04:46.068970",
+      "scraped_at": "2026-12-05T06:12:55.649375",
+      "last_seen_at": "2026-12-05T06:12:55.649375",
+      "expires_at": "2026-12-08T06:12:55.649376",
       "content_status": "pending"
     },
     {
@@ -1621,9 +1621,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.069062",
-      "last_seen_at": "2026-12-04T13:04:46.069062",
-      "expires_at": "2026-12-07T13:04:46.069066",
+      "scraped_at": "2026-12-05T06:12:55.649423",
+      "last_seen_at": "2026-12-05T06:12:55.649423",
+      "expires_at": "2026-12-08T06:12:55.649426",
       "content_status": "pending"
     },
     {
@@ -1642,9 +1642,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.069168",
-      "last_seen_at": "2026-12-04T13:04:46.069168",
-      "expires_at": "2026-12-07T13:04:46.069170",
+      "scraped_at": "2026-12-05T06:12:55.649481",
+      "last_seen_at": "2026-12-05T06:12:55.649481",
+      "expires_at": "2026-12-08T06:12:55.649482",
       "content_status": "pending"
     },
     {
@@ -1663,9 +1663,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.069266",
-      "last_seen_at": "2026-12-04T13:04:46.069266",
-      "expires_at": "2026-12-07T13:04:46.069268",
+      "scraped_at": "2026-12-05T06:12:55.649533",
+      "last_seen_at": "2026-12-05T06:12:55.649533",
+      "expires_at": "2026-12-08T06:12:55.649534",
       "content_status": "pending"
     },
     {
@@ -1684,9 +1684,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.069366",
-      "last_seen_at": "2026-12-04T13:04:46.069366",
-      "expires_at": "2026-12-07T13:04:46.069368",
+      "scraped_at": "2026-12-05T06:12:55.649588",
+      "last_seen_at": "2026-12-05T06:12:55.649588",
+      "expires_at": "2026-12-08T06:12:55.649589",
       "content_status": "pending"
     },
     {
@@ -1705,9 +1705,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.069480",
-      "last_seen_at": "2026-12-04T13:04:46.069480",
-      "expires_at": "2026-12-07T13:04:46.069482",
+      "scraped_at": "2026-12-05T06:12:55.649642",
+      "last_seen_at": "2026-12-05T06:12:55.649642",
+      "expires_at": "2026-12-08T06:12:55.649643",
       "content_status": "pending"
     },
     {
@@ -1726,9 +1726,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.069570",
-      "last_seen_at": "2026-12-04T13:04:46.069570",
-      "expires_at": "2026-12-07T13:04:46.069572",
+      "scraped_at": "2026-12-05T06:12:55.649693",
+      "last_seen_at": "2026-12-05T06:12:55.649693",
+      "expires_at": "2026-12-08T06:12:55.649694",
       "content_status": "pending"
     },
     {
@@ -1747,9 +1747,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.069664",
-      "last_seen_at": "2026-12-04T13:04:46.069664",
-      "expires_at": "2026-12-07T13:04:46.069666",
+      "scraped_at": "2026-12-05T06:12:55.649744",
+      "last_seen_at": "2026-12-05T06:12:55.649744",
+      "expires_at": "2026-12-08T06:12:55.649745",
       "content_status": "pending"
     },
     {
@@ -1768,9 +1768,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.069756",
-      "last_seen_at": "2026-12-04T13:04:46.069756",
-      "expires_at": "2026-12-07T13:04:46.069758",
+      "scraped_at": "2026-12-05T06:12:55.649793",
+      "last_seen_at": "2026-12-05T06:12:55.649793",
+      "expires_at": "2026-12-08T06:12:55.649794",
       "content_status": "pending"
     },
     {
@@ -1789,9 +1789,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.069843",
-      "last_seen_at": "2026-12-04T13:04:46.069843",
-      "expires_at": "2026-12-07T13:04:46.069845",
+      "scraped_at": "2026-12-05T06:12:55.649837",
+      "last_seen_at": "2026-12-05T06:12:55.649837",
+      "expires_at": "2026-12-08T06:12:55.649838",
       "content_status": "pending"
     },
     {
@@ -1810,9 +1810,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.069935",
-      "last_seen_at": "2026-12-04T13:04:46.069935",
-      "expires_at": "2026-12-07T13:04:46.069937",
+      "scraped_at": "2026-12-05T06:12:55.649886",
+      "last_seen_at": "2026-12-05T06:12:55.649886",
+      "expires_at": "2026-12-08T06:12:55.649887",
       "content_status": "pending"
     },
     {
@@ -1831,9 +1831,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.070024",
-      "last_seen_at": "2026-12-04T13:04:46.070024",
-      "expires_at": "2026-12-07T13:04:46.070029",
+      "scraped_at": "2026-12-05T06:12:55.649930",
+      "last_seen_at": "2026-12-05T06:12:55.649930",
+      "expires_at": "2026-12-08T06:12:55.649933",
       "content_status": "pending"
     },
     {
@@ -1852,9 +1852,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.070124",
-      "last_seen_at": "2026-12-04T13:04:46.070124",
-      "expires_at": "2026-12-07T13:04:46.070126",
+      "scraped_at": "2026-12-05T06:12:55.649985",
+      "last_seen_at": "2026-12-05T06:12:55.649985",
+      "expires_at": "2026-12-08T06:12:55.649985",
       "content_status": "pending"
     },
     {
@@ -1873,9 +1873,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.070217",
-      "last_seen_at": "2026-12-04T13:04:46.070217",
-      "expires_at": "2026-12-07T13:04:46.070219",
+      "scraped_at": "2026-12-05T06:12:55.650035",
+      "last_seen_at": "2026-12-05T06:12:55.650035",
+      "expires_at": "2026-12-08T06:12:55.650036",
       "content_status": "pending"
     },
     {
@@ -1894,9 +1894,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.070315",
-      "last_seen_at": "2026-12-04T13:04:46.070315",
-      "expires_at": "2026-12-07T13:04:46.070318",
+      "scraped_at": "2026-12-05T06:12:55.650083",
+      "last_seen_at": "2026-12-05T06:12:55.650083",
+      "expires_at": "2026-12-08T06:12:55.650083",
       "content_status": "pending"
     },
     {
@@ -1915,9 +1915,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.070418",
-      "last_seen_at": "2026-12-04T13:04:46.070418",
-      "expires_at": "2026-12-07T13:04:46.070421",
+      "scraped_at": "2026-12-05T06:12:55.650128",
+      "last_seen_at": "2026-12-05T06:12:55.650128",
+      "expires_at": "2026-12-08T06:12:55.650129",
       "content_status": "pending"
     },
     {
@@ -1936,9 +1936,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.070519",
-      "last_seen_at": "2026-12-04T13:04:46.070519",
-      "expires_at": "2026-12-07T13:04:46.070521",
+      "scraped_at": "2026-12-05T06:12:55.650178",
+      "last_seen_at": "2026-12-05T06:12:55.650178",
+      "expires_at": "2026-12-08T06:12:55.650179",
       "content_status": "pending"
     },
     {
@@ -1957,9 +1957,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.070613",
-      "last_seen_at": "2026-12-04T13:04:46.070613",
-      "expires_at": "2026-12-07T13:04:46.070615",
+      "scraped_at": "2026-12-05T06:12:55.650236",
+      "last_seen_at": "2026-12-05T06:12:55.650236",
+      "expires_at": "2026-12-08T06:12:55.650236",
       "content_status": "pending"
     },
     {
@@ -1978,9 +1978,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.070707",
-      "last_seen_at": "2026-12-04T13:04:46.070707",
-      "expires_at": "2026-12-07T13:04:46.070709",
+      "scraped_at": "2026-12-05T06:12:55.650286",
+      "last_seen_at": "2026-12-05T06:12:55.650286",
+      "expires_at": "2026-12-08T06:12:55.650286",
       "content_status": "pending"
     },
     {
@@ -1999,9 +1999,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.070799",
-      "last_seen_at": "2026-12-04T13:04:46.070799",
-      "expires_at": "2026-12-07T13:04:46.070800",
+      "scraped_at": "2026-12-05T06:12:55.650335",
+      "last_seen_at": "2026-12-05T06:12:55.650335",
+      "expires_at": "2026-12-08T06:12:55.650335",
       "content_status": "pending"
     },
     {
@@ -2020,9 +2020,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.070896",
-      "last_seen_at": "2026-12-04T13:04:46.070896",
-      "expires_at": "2026-12-07T13:04:46.070898",
+      "scraped_at": "2026-12-05T06:12:55.650390",
+      "last_seen_at": "2026-12-05T06:12:55.650390",
+      "expires_at": "2026-12-08T06:12:55.650391",
       "content_status": "pending"
     },
     {
@@ -2041,9 +2041,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.070997",
-      "last_seen_at": "2026-12-04T13:04:46.070997",
-      "expires_at": "2026-12-07T13:04:46.071002",
+      "scraped_at": "2026-12-05T06:12:55.650445",
+      "last_seen_at": "2026-12-05T06:12:55.650445",
+      "expires_at": "2026-12-08T06:12:55.650448",
       "content_status": "pending"
     },
     {
@@ -2062,9 +2062,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.071097",
-      "last_seen_at": "2026-12-04T13:04:46.071097",
-      "expires_at": "2026-12-07T13:04:46.071099",
+      "scraped_at": "2026-12-05T06:12:55.650495",
+      "last_seen_at": "2026-12-05T06:12:55.650495",
+      "expires_at": "2026-12-08T06:12:55.650496",
       "content_status": "pending"
     },
     {
@@ -2083,9 +2083,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.071197",
-      "last_seen_at": "2026-12-04T13:04:46.071197",
-      "expires_at": "2026-12-07T13:04:46.071199",
+      "scraped_at": "2026-12-05T06:12:55.650548",
+      "last_seen_at": "2026-12-05T06:12:55.650548",
+      "expires_at": "2026-12-08T06:12:55.650549",
       "content_status": "pending"
     },
     {
@@ -2104,9 +2104,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.071296",
-      "last_seen_at": "2026-12-04T13:04:46.071296",
-      "expires_at": "2026-12-07T13:04:46.071298",
+      "scraped_at": "2026-12-05T06:12:55.650603",
+      "last_seen_at": "2026-12-05T06:12:55.650603",
+      "expires_at": "2026-12-08T06:12:55.650604",
       "content_status": "pending"
     },
     {
@@ -2125,9 +2125,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.071406",
-      "last_seen_at": "2026-12-04T13:04:46.071406",
-      "expires_at": "2026-12-07T13:04:46.071409",
+      "scraped_at": "2026-12-05T06:12:55.650655",
+      "last_seen_at": "2026-12-05T06:12:55.650655",
+      "expires_at": "2026-12-08T06:12:55.650656",
       "content_status": "pending"
     },
     {
@@ -2146,9 +2146,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.071502",
-      "last_seen_at": "2026-12-04T13:04:46.071502",
-      "expires_at": "2026-12-07T13:04:46.071504",
+      "scraped_at": "2026-12-05T06:12:55.650700",
+      "last_seen_at": "2026-12-05T06:12:55.650700",
+      "expires_at": "2026-12-08T06:12:55.650701",
       "content_status": "pending"
     },
     {
@@ -2167,9 +2167,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.071590",
-      "last_seen_at": "2026-12-04T13:04:46.071590",
-      "expires_at": "2026-12-07T13:04:46.071592",
+      "scraped_at": "2026-12-05T06:12:55.650746",
+      "last_seen_at": "2026-12-05T06:12:55.650746",
+      "expires_at": "2026-12-08T06:12:55.650747",
       "content_status": "pending"
     },
     {
@@ -2188,9 +2188,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.071693",
-      "last_seen_at": "2026-12-04T13:04:46.071693",
-      "expires_at": "2026-12-07T13:04:46.071695",
+      "scraped_at": "2026-12-05T06:12:55.650800",
+      "last_seen_at": "2026-12-05T06:12:55.650800",
+      "expires_at": "2026-12-08T06:12:55.650801",
       "content_status": "pending"
     },
     {
@@ -2209,9 +2209,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.071794",
-      "last_seen_at": "2026-12-04T13:04:46.071794",
-      "expires_at": "2026-12-07T13:04:46.071796",
+      "scraped_at": "2026-12-05T06:12:55.650853",
+      "last_seen_at": "2026-12-05T06:12:55.650853",
+      "expires_at": "2026-12-08T06:12:55.650854",
       "content_status": "pending"
     },
     {
@@ -2230,9 +2230,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.071882",
-      "last_seen_at": "2026-12-04T13:04:46.071882",
-      "expires_at": "2026-12-07T13:04:46.071884",
+      "scraped_at": "2026-12-05T06:12:55.650900",
+      "last_seen_at": "2026-12-05T06:12:55.650900",
+      "expires_at": "2026-12-08T06:12:55.650901",
       "content_status": "pending"
     },
     {
@@ -2251,9 +2251,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.071977",
-      "last_seen_at": "2026-12-04T13:04:46.071977",
-      "expires_at": "2026-12-07T13:04:46.071982",
+      "scraped_at": "2026-12-05T06:12:55.650951",
+      "last_seen_at": "2026-12-05T06:12:55.650951",
+      "expires_at": "2026-12-08T06:12:55.650953",
       "content_status": "pending"
     },
     {
@@ -2272,9 +2272,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.072156",
-      "last_seen_at": "2026-12-04T13:04:46.072156",
-      "expires_at": "2026-12-07T13:04:46.072158",
+      "scraped_at": "2026-12-05T06:12:55.651039",
+      "last_seen_at": "2026-12-05T06:12:55.651039",
+      "expires_at": "2026-12-08T06:12:55.651039",
       "content_status": "pending"
     },
     {
@@ -2293,9 +2293,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.072259",
-      "last_seen_at": "2026-12-04T13:04:46.072259",
-      "expires_at": "2026-12-07T13:04:46.072261",
+      "scraped_at": "2026-12-05T06:12:55.651090",
+      "last_seen_at": "2026-12-05T06:12:55.651090",
+      "expires_at": "2026-12-08T06:12:55.651091",
       "content_status": "pending"
     },
     {
@@ -2314,9 +2314,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.072359",
-      "last_seen_at": "2026-12-04T13:04:46.072359",
-      "expires_at": "2026-12-07T13:04:46.072361",
+      "scraped_at": "2026-12-05T06:12:55.651141",
+      "last_seen_at": "2026-12-05T06:12:55.651141",
+      "expires_at": "2026-12-08T06:12:55.651142",
       "content_status": "pending"
     },
     {
@@ -2335,9 +2335,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.072481",
-      "last_seen_at": "2026-12-04T13:04:46.072481",
-      "expires_at": "2026-12-07T13:04:46.072484",
+      "scraped_at": "2026-12-05T06:12:55.651192",
+      "last_seen_at": "2026-12-05T06:12:55.651192",
+      "expires_at": "2026-12-08T06:12:55.651193",
       "content_status": "pending"
     },
     {
@@ -2356,9 +2356,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.072573",
-      "last_seen_at": "2026-12-04T13:04:46.072573",
-      "expires_at": "2026-12-07T13:04:46.072574",
+      "scraped_at": "2026-12-05T06:12:55.651242",
+      "last_seen_at": "2026-12-05T06:12:55.651242",
+      "expires_at": "2026-12-08T06:12:55.651243",
       "content_status": "pending"
     },
     {
@@ -2377,9 +2377,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.072660",
-      "last_seen_at": "2026-12-04T13:04:46.072660",
-      "expires_at": "2026-12-07T13:04:46.072662",
+      "scraped_at": "2026-12-05T06:12:55.651287",
+      "last_seen_at": "2026-12-05T06:12:55.651287",
+      "expires_at": "2026-12-08T06:12:55.651288",
       "content_status": "pending"
     },
     {
@@ -2398,9 +2398,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.072748",
-      "last_seen_at": "2026-12-04T13:04:46.072748",
-      "expires_at": "2026-12-07T13:04:46.072749",
+      "scraped_at": "2026-12-05T06:12:55.651329",
+      "last_seen_at": "2026-12-05T06:12:55.651329",
+      "expires_at": "2026-12-08T06:12:55.651330",
       "content_status": "pending"
     },
     {
@@ -2419,9 +2419,9 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.072846",
-      "last_seen_at": "2026-12-04T13:04:46.072846",
-      "expires_at": "2026-12-07T13:04:46.072848",
+      "scraped_at": "2026-12-05T06:12:55.651378",
+      "last_seen_at": "2026-12-05T06:12:55.651378",
+      "expires_at": "2026-12-08T06:12:55.651379",
       "content_status": "pending"
     },
     {
@@ -2440,19 +2440,61 @@
       "students": null,
       "course_language": "en",
       "is_expired": false,
-      "scraped_at": "2026-12-04T13:04:46.072934",
-      "last_seen_at": "2026-12-04T13:04:46.072934",
-      "expires_at": "2026-12-07T13:04:46.072936",
+      "scraped_at": "2026-12-05T06:12:55.651420",
+      "last_seen_at": "2026-12-05T06:12:55.651420",
+      "expires_at": "2026-12-08T06:12:55.651420",
+      "content_status": "pending"
+    },
+    {
+      "id": "udemy:claude-ai-beginner-masterclass",
+      "slug": "claude-ai-beginner-masterclass",
+      "title": "Claude AI Beginner Masterclass",
+      "url": "https://www.udemy.com/course/claude-ai-beginner-masterclass/",
+      "platform": "Udemy",
+      "coupon_code": null,
+      "category": "data",
+      "source": "udemyfree.eu.org",
+      "thumbnail": "https://img-c.udemycdn.com/course/750x422/7175268_3d00.jpg",
+      "instructor": null,
+      "description": null,
+      "rating": null,
+      "students": null,
+      "course_language": null,
+      "is_expired": false,
+      "scraped_at": "2026-12-05T06:13:02.529570",
+      "last_seen_at": "2026-12-05T06:13:02.529570",
+      "expires_at": "2026-12-08T06:13:02.529582",
+      "content_status": "pending"
+    },
+    {
+      "id": "udemy:overthinking",
+      "slug": "overthinking",
+      "title": "Break Free from Overthinking",
+      "url": "https://www.udemy.com/course/overthinking/",
+      "platform": "Udemy",
+      "coupon_code": null,
+      "category": "general",
+      "source": "udemyfree.eu.org",
+      "thumbnail": "https://img-c.udemycdn.com/course/750x422/7129195_8949.jpg",
+      "instructor": null,
+      "description": null,
+      "rating": null,
+      "students": null,
+      "course_language": null,
+      "is_expired": false,
+      "scraped_at": "2026-12-05T06:13:18.393412",
+      "last_seen_at": "2026-12-05T06:13:18.393412",
+      "expires_at": "2026-12-08T06:13:18.393424",
       "content_status": "pending"
     }
   ],
   "by_category": {
     "business": 18,
-    "general": 66,
+    "general": 67,
     "programming": 16,
     "personal": 3,
     "it": 1,
-    "data": 7,
+    "data": 8,
     "design": 1,
     "language": 1
   }
